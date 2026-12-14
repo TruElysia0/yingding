@@ -1,0 +1,56 @@
+樱顶漫游 · 武汉大学
+YINGDING WALK  /  Scene & software credits
+
+这是依据公开资料和共同制作的 Blender 场景完成的建筑可视化作品。
+阅览室表现历史陈设，斋舍内部为示意空间。
+本作品用于线上游览，不指示现实通行权限或实时开放状态。
+
+v17 行人体验版
+六名虚拟访客基于 Mint 的 CC0 便装模型制作。
+https://mint.gg/free-3d-models/collection/everyday-people/realistic
+模型清单、原始下载地址及源文件 SHA-256 见 people/credits.json。
+Web 版独立制作骨骼与蒙皮、鞋底接触、背包与挎包、动作重定向和行走逻辑。
+步行动捕选自 Carnegie Mellon University Graphics Lab Motion Capture Database
+http://mocap.cs.cmu.edu/   07_01、07_03、35_03
+The data used in this project was obtained from mocap.cs.cmu.edu.
+The database was created with funding from NSF EIA-0196217.
+
+场景与地理资料
+原始建筑、山体、台阶和植栽由本项目的 Blender 场景提供。
+经 Web 转换的分区模型、纹理、车辆和灯具坐标可在 world/index.json 中追溯。
+周边建筑轮廓与校园平面参考 © OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+Open Database License 1.0   https://opendatacommons.org/licenses/odbl/1-0/
+建筑相对坐标经过当地场景配准，地理底图不适合用于实际导航。
+
+表面、天空和植被
+Poly Haven  /  CC0   https://polyhaven.com/license
+Web 版的补充材质及天空可通过 https://polyhaven.com/a/ 后接下列名称查阅。
+qwantani_morning_puresky, kloofendal_48d_partly_cloudy_puresky,
+qwantani_sunset_puresky, qwantani_night_puresky, kloofendal_overcast_puresky,
+granite_tile_02, concrete_pavement_02, sakura_bark, grass_ground,
+flower_scattered_asphalt, grey_plaster, cherry_veneer.
+Blender 素材库的 Poly Haven 文件与作者记录见项目源目录的 assets/textures/sources.json。
+花簇、草叶等 Web 细节由项目脚本绘制。风、雨、鸟鸣、虫声和脚步由 Web Audio 实时合成。
+
+南庭车辆  /  CC BY 4.0   https://creativecommons.org/licenses/by/4.0/
+Tesla 2018 Model 3  /  Ameer Studio
+https://sketchfab.com/3d-models/tesla-2018-model-3-5ef9b845aaf44203b6d04e2c677e444f
+Mercedes E Class W212  /  Peter_D
+https://sketchfab.com/3d-models/mercedes-e-class-w212-119c5e10733142b197aa53b86f6aeb04
+Hyundai Kona 2022  /  Techno Kunal Gamerz
+https://sketchfab.com/3d-models/hyundai-kona-2022-7d1d7fda8e0a445491ddff8634d8de95
+2020 Volkswagen Passat  /  GT500Kicks!
+https://sketchfab.com/3d-models/2020-volkswagen-passat-b6c08f2339b14f0b873cd36a96165da2
+按场景比例调整，重制漆面、车窗、轮胎、虚构号牌及外观细节。Web 版另做网格简化、压缩与局部反射。
+
+字体和运行时软件
+Noto Serif SC 字形子集  /  SIL Open Font License 1.1   fonts/OFL.txt
+Three.js  /  MIT   licenses/three.txt
+three-mesh-bvh  /  MIT   licenses/three-mesh-bvh.txt
+meshoptimizer  /  MIT   licenses/meshoptimizer.txt
+ktx-parse  /  MIT   licenses/ktx-parse.txt
+zstddec  /  MIT   licenses/zstddec.txt
+Zstandard  /  BSD   licenses/zstd.txt
+Basis Universal transcoder  /  Apache 2.0   licenses/apache-2.0.txt
+https://github.com/BinomialLLC/basis_universal
